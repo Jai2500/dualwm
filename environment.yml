@@ -1,0 +1,13 @@
+# Conda alternative to uv: Python and ffmpeg from conda-forge, the Python packages (pinned) with pip.
+# Run from the repository root:
+#   conda env create -f environment.yml && conda activate dualwm
+name: dualwm
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - ffmpeg=8.0
+  - pip
+  - pip:
+      - -r requirements.txt
+      - -e . --no-deps

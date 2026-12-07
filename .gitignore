@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.egg-info/
+build/
+runs/
+out/
+wandb/
+checkpoints/

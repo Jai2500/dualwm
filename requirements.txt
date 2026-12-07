@@ -1,0 +1,286 @@
+# Pinned versions for pip (generated from uv.lock: uv export --frozen --no-hashes --extra all --no-emit-project).
+#   pip install -r requirements.txt && pip install -e . --no-deps
+--extra-index-url https://download.pytorch.org/whl/cu128
+accelerate==1.13.0
+    # via dualwm
+asttokens==3.0.2
+    # via stack-data
+certifi==2026.11.20
+    # via requests
+charset-normalizer==3.5.3
+    # via requests
+colorama==0.4.6 ; sys_platform == 'win32'
+    # via
+    #   ipython
+    #   tqdm
+contourpy==1.4.0
+    # via matplotlib
+cuda-bindings==12.9.4 ; sys_platform == 'linux'
+    # via torch
+cuda-pathfinder==1.9.1 ; sys_platform == 'linux'
+    # via cuda-bindings
+cycler==0.12.1
+    # via matplotlib
+diffusers==0.34.0
+    # via dualwm
+einops==0.8.2
+    # via dualwm
+executing==2.3.0
+    # via stack-data
+filelock==4.3.3
+    # via
+    #   diffusers
+    #   huggingface-hub
+    #   torch
+    #   transformers
+fonttools==4.69.1
+    # via matplotlib
+fsspec==2026.9.0
+    # via
+    #   huggingface-hub
+    #   torch
+h5py==3.15.1
+    # via dualwm
+hf-xet==1.8.0 ; platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64'
+    # via huggingface-hub
+huggingface-hub==0.36.2
+    # via
+    #   accelerate
+    #   diffusers
+    #   dualwm
+    #   timm
+    #   tokenizers
+    #   transformers
+idna==3.21
+    # via requests
+imageio==2.38.2
+    # via scikit-image
+importlib-metadata==10.2.0
+    # via diffusers
+ipython==9.19.1
+    # via mediapy
+ipython-pygments-lexers==1.2.0
+    # via ipython
+jedi==0.20.1
+    # via ipython
+jinja2==3.1.6
+    # via torch
+kiwisolver==1.5.1
+    # via matplotlib
+lazy-importer==0.1.0
+    # via importlib-metadata
+lazy-loader==0.6
+    # via scikit-image
+lightning-utilities==0.15.3
+    # via torchmetrics
+lpips==0.1.4
+    # via dualwm
+markupsafe==3.0.4
+    # via jinja2
+matplotlib==3.11.2
+    # via mediapy
+matplotlib-inline==0.2.2
+    # via ipython
+mediapy==1.2.7
+    # via dualwm
+mpmath==1.3.0
+    # via sympy
+networkx==3.7
+    # via
+    #   scikit-image
+    #   torch
+numpy==2.5.4
+    # via
+    #   accelerate
+    #   contourpy
+    #   diffusers
+    #   dualwm
+    #   h5py
+    #   imageio
+    #   lpips
+    #   matplotlib
+    #   mediapy
+    #   pandas
+    #   scikit-image
+    #   scipy
+    #   tifffile
+    #   torch-fidelity
+    #   torchmetrics
+    #   torchvision
+    #   transformers
+nvidia-cublas-cu12==12.8.4.1 ; sys_platform == 'linux'
+    # via
+    #   nvidia-cudnn-cu12
+    #   nvidia-cusolver-cu12
+    #   torch
+nvidia-cuda-cupti-cu12==12.8.90 ; sys_platform == 'linux'
+    # via torch
+nvidia-cuda-nvrtc-cu12==12.8.93 ; sys_platform == 'linux'
+    # via torch
+nvidia-cuda-runtime-cu12==12.8.90 ; sys_platform == 'linux'
+    # via torch
+nvidia-cudnn-cu12==9.10.2.21 ; sys_platform == 'linux'
+    # via torch
+nvidia-cufft-cu12==11.3.3.83 ; sys_platform == 'linux'
+    # via torch
+nvidia-cufile-cu12==1.13.1.3 ; sys_platform == 'linux'
+    # via torch
+nvidia-curand-cu12==10.3.9.90 ; sys_platform == 'linux'
+    # via torch
+nvidia-cusolver-cu12==11.7.3.90 ; sys_platform == 'linux'
+    # via torch
+nvidia-cusparse-cu12==12.5.8.93 ; sys_platform == 'linux'
+    # via
+    #   nvidia-cusolver-cu12
+    #   torch
+nvidia-cusparselt-cu12==0.7.1 ; sys_platform == 'linux'
+    # via torch
+nvidia-nccl-cu12==2.27.5 ; sys_platform == 'linux'
+    # via torch
+nvidia-nvjitlink-cu12==12.8.93 ; sys_platform == 'linux'
+    # via
+    #   nvidia-cufft-cu12
+    #   nvidia-cusolver-cu12
+    #   nvidia-cusparse-cu12
+    #   torch
+nvidia-nvshmem-cu12==3.4.5 ; sys_platform == 'linux'
+    # via torch
+nvidia-nvtx-cu12==12.8.90 ; sys_platform == 'linux'
+    # via torch
+packaging==26.4
+    # via
+    #   accelerate
+    #   huggingface-hub
+    #   lazy-loader
+    #   lightning-utilities
+    #   matplotlib
+    #   scikit-image
+    #   torchmetrics
+    #   transformers
+pandas==3.1.0
+    # via dualwm
+parso==0.8.7
+    # via jedi
+pexpect==4.9.0 ; sys_platform != 'emscripten' and sys_platform != 'win32'
+    # via ipython
+pillow==13.0.0
+    # via
+    #   diffusers
+    #   dualwm
+    #   imageio
+    #   matplotlib
+    #   mediapy
+    #   scikit-image
+    #   torch-fidelity
+    #   torchvision
+prompt-toolkit==3.0.53
+    # via ipython
+psutil==7.2.2
+    # via
+    #   accelerate
+    #   ipython
+ptyprocess==0.7.0 ; sys_platform != 'emscripten' and sys_platform != 'win32'
+    # via pexpect
+pure-eval==0.2.4
+    # via stack-data
+pygments==2.21.0
+    # via
+    #   ipython
+    #   ipython-pygments-lexers
+pyparsing==3.3.3
+    # via matplotlib
+python-dateutil==4.0.0
+    # via
+    #   matplotlib
+    #   pandas
+pyyaml==6.0.4
+    # via
+    #   accelerate
+    #   huggingface-hub
+    #   timm
+    #   transformers
+regex==2026.12.6
+    # via
+    #   diffusers
+    #   transformers
+requests==2.34.2
+    # via
+    #   diffusers
+    #   huggingface-hub
+    #   transformers
+safetensors==0.8.0
+    # via
+    #   accelerate
+    #   diffusers
+    #   dualwm
+    #   timm
+    #   transformers
+scikit-image==0.26.0
+    # via dualwm
+scipy==1.18.1
+    # via
+    #   dualwm
+    #   lpips
+    #   scikit-image
+    #   torch-fidelity
+setuptools==84.2.1
+    # via torch
+stack-data==0.6.3
+    # via ipython
+sympy==1.14.0
+    # via torch
+tifffile==2026.11.26
+    # via scikit-image
+timm==1.0.30
+    # via dualwm
+tokenizers==0.22.2
+    # via transformers
+torch==2.10.0+cu128
+    # via
+    #   accelerate
+    #   dualwm
+    #   lpips
+    #   timm
+    #   torch-fidelity
+    #   torchmetrics
+    #   torchvision
+torch-fidelity==0.3.0
+    # via dualwm
+torchmetrics==1.8.2
+    # via dualwm
+torchvision==0.25.0+cu128
+    # via
+    #   dualwm
+    #   lpips
+    #   timm
+    #   torch-fidelity
+tqdm==4.70.1
+    # via
+    #   dualwm
+    #   huggingface-hub
+    #   lpips
+    #   torch-fidelity
+    #   transformers
+traitlets==5.16.1
+    # via
+    #   ipython
+    #   matplotlib-inline
+transformers==4.57.6
+    # via dualwm
+triton==3.6.0 ; sys_platform == 'linux'
+    # via torch
+typing-extensions==4.16.0
+    # via
+    #   huggingface-hub
+    #   lightning-utilities
+    #   torch
+tzdata==2026.6
+    # via
+    #   pandas
+    #   python-dateutil
+urllib3==2.8.0
+    # via requests
+wcwidth==0.9.6
+    # via prompt-toolkit
+zipp==4.1.2
+    # via importlib-metadata
