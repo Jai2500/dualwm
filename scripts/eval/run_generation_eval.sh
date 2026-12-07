@@ -3,7 +3,7 @@
 # rollout scoring and the reports. The 8 logical shards are spread over the GPUs (shard s runs on GPU s mod #GPUs), so
 # the window order within each shard, and hence the sampler noise, is the same for every model and GPU count.
 #
-#   CKPT=dualwm_118k.pt OUT=eval/dualwm DATA=/data/droid I3D=i3d_torchscript.pt bash scripts/eval/run_generation_eval.sh
+#   CKPT=3view OUT=eval/dualwm DATA=/data/droid I3D=i3d_torchscript.pt bash scripts/eval/run_generation_eval.sh
 #
 # Optional: REF=eval/base (a run evaluated the same way, for paired differences), STAGES="sets rollouts score report",
 # FEEDBACK=damped|chain|forecast|none, BAND=1,20|none, NUM_WINDOWS=256, EVAL_SEED=42, GPUS="0 1 2 3".

@@ -7,7 +7,7 @@ dumped per window for scripts/eval/score_rollouts.py.
 Sampler noise comes from the global random stream, seeded once with --eval_seed and consumed window after window in the
 shard's order, so two models are noise-paired when they run the same windows with the same shard layout.
 
-    python scripts/eval/rollouts.py --ckpt_path dualwm_118k.pt --packed_root DATA/droid_packed --meta_dir DATA/meta \
+    python scripts/eval/rollouts.py --ckpt_path 3view --packed_root DATA/droid_packed --meta_dir DATA/meta \
         --output_dir eval/dualwm/rollouts [--n_chunks 10] [--shard_idx i --num_shards n]
 
 Writes dumps/sample_<window>.npz: pred_rgb, gt_rgb (V, 1 + 4K, H, W, 3) uint8 (frame 0 = the real current frame),

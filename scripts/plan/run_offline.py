@@ -10,10 +10,10 @@ The window lists come from scripts/plan/make_lists.py; their DROID windows point
 scripts/plan/build_planning_set.py, the lab windows to the lab set released with JEPA-WMs. Settings of the paper's runs:
 
   DROID sets (cloth, other tasks, subtasks), 15 Hz, action steps of 4 raw frames (0.27 s):
-    python scripts/plan/run_offline.py --ckpt dualwm_3v.pt --episodes $LISTS/droid_cloth.jsonl \
+    python scripts/plan/run_offline.py --ckpt 3view --episodes $LISTS/droid_cloth.jsonl \
         --data_root $PLAN_DATA --meta_dir $DATA/droid_meta --views ext1,ext2,wrist --crop native --step_raw 4 \
         --out runs/plan/cloth_3v
-  the exterior-only model: --ckpt dualwm_ext.pt --views ext2
+  the exterior-only model: --ckpt exterior --views ext2
   the lab set: --episodes $LISTS/lab.jsonl --data_root $JEPA_WMS_DATA --views ext2 --crop centre169 --hz_raw 30 --step_raw 8
 
 Context: the current frame and six frames 0.8 s apart before it (frame 0 repeated before the recording starts).

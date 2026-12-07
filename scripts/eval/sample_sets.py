@@ -9,7 +9,7 @@ sampler noise is paired across models. Per view, averaged over the samples:
   dists   DISTS per frame, averaged
   sharp   |log| of the ratio of the frame's Laplacian variance to the real frame's, averaged
 
-    python scripts/eval/sample_sets.py --ckpt_path dualwm_118k.pt --packed_root DATA/droid_packed --meta_dir DATA/meta \
+    python scripts/eval/sample_sets.py --ckpt_path 3view --packed_root DATA/droid_packed --meta_dir DATA/meta \
         --output_dir eval/dualwm/sets [--feedback damped --band 1,20] [--shard_idx i --num_shards n]
 
 Writes rows_shard<i>of<n>.jsonl (one row per window) and config.json; scripts/eval/report.py sets summarizes them.

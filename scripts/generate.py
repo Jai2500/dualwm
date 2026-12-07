@@ -1,6 +1,6 @@
 """Generate one chunk (0.8 s) of video for a DROID window and save it next to the real frames.
 
-  python scripts/generate.py --ckpt checkpoints/dualwm_3view_118k.safetensors --packed_root $DATA/droid_packed --meta_dir $DATA/meta \
+  python scripts/generate.py --ckpt 3view --packed_root $DATA/droid_packed --meta_dir $DATA/meta \
       --episode 12345 --frame 60 --out out/demo
 
 Writes <out>/window.png (rows: the views; columns: the current frame and the 4 generated frames, real frames below
@@ -27,7 +27,7 @@ from dualwm.models.sampler import encode_actions, sample_window               # 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--ckpt", required=True)
+    p.add_argument("--ckpt", required=True, help="checkpoint file, or 3view / exterior (the released models, from the Hub)")
     p.add_argument("--packed_root", required=True)
     p.add_argument("--meta_dir", required=True)
     p.add_argument("--split", default="val")

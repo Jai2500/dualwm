@@ -7,7 +7,7 @@ the generated last frame becomes the next chunk's current frame, the history hol
 frames first, then generated ones), and the DINO history holds the DINO features of each history frame decoded alone.
 At every chunk the predictions of dualwm/eval/forecast.py are scored against the real future.
 
-  python scripts/eval/forecast_probe.py --ckpt dualwm_3v.pt --packed_root $DATA/droid_packed --meta_dir $DATA/meta \
+  python scripts/eval/forecast_probe.py --ckpt 3view --packed_root $DATA/droid_packed --meta_dir $DATA/meta \
       --num_windows 256 --chunks 6 --shard 0/8 --out runs/forecast/dualwm
   python scripts/eval/forecast_probe.py --summarize runs/forecast/dualwm
 

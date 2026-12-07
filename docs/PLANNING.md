@@ -115,13 +115,13 @@ python scripts/plan/build_planning_set.py --droid_raw /data/droid_raw/1.0.1 --ou
 
 ```bash
 # three views
-python scripts/plan/run_offline.py --ckpt dualwm_3v.pt --episodes $LISTS/droid_cloth.jsonl --data_root $PLAN_DATA \
+python scripts/plan/run_offline.py --ckpt 3view --episodes $LISTS/droid_cloth.jsonl --data_root $PLAN_DATA \
     --meta_dir $DATA/droid_meta --views ext1,ext2,wrist --crop native --step_raw 4 --out runs/plan/cloth_3v
 # exterior only (DROID's ext2 camera)
-python scripts/plan/run_offline.py --ckpt dualwm_ext.pt --episodes $LISTS/droid_cloth.jsonl --data_root $PLAN_DATA \
+python scripts/plan/run_offline.py --ckpt exterior --episodes $LISTS/droid_cloth.jsonl --data_root $PLAN_DATA \
     --meta_dir $DATA/droid_meta --views ext2 --crop native --step_raw 4 --out runs/plan/cloth_ext
 # lab set (exterior only; 640 x 480 frames at 30 Hz)
-python scripts/plan/run_offline.py --ckpt dualwm_ext.pt --episodes $LISTS/lab.jsonl --data_root $JEPA_WMS_DATA \
+python scripts/plan/run_offline.py --ckpt exterior --episodes $LISTS/lab.jsonl --data_root $JEPA_WMS_DATA \
     --meta_dir $DATA/droid_meta --views ext2 --crop centre169 --hz_raw 30 --step_raw 8 --out runs/plan/lab_ext
 python scripts/plan/summarize.py runs/plan/cloth_3v runs/plan/cloth_ext --ref runs/plan/cloth_3v
 ```
@@ -162,7 +162,7 @@ This script reproduces the supplement's forecast table and its paired intervals.
 
 ```bash
 for s in 0 1 2 3 4 5 6 7; do
-  python scripts/eval/forecast_probe.py --ckpt dualwm_3v.pt --packed_root $DATA/droid_packed --meta_dir $DATA/meta \
+  python scripts/eval/forecast_probe.py --ckpt 3view --packed_root $DATA/droid_packed --meta_dir $DATA/meta \
       --num_windows 256 --chunks 6 --shard $s/8 --out runs/forecast/dualwm
 done
 python scripts/eval/forecast_probe.py --summarize runs/forecast/dualwm

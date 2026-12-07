@@ -87,10 +87,10 @@ implementation (`--i3d_weights`). torch-fidelity downloads the Inception weights
 All stages on one machine, the 8 shards spread over its GPUs:
 
 ```bash
-CKPT=ckpts/dualwm_118k.pt OUT=eval/dualwm DATA=/data/droid I3D=weights/i3d_torchscript.pt \
+CKPT=3view OUT=eval/dualwm DATA=/data/droid I3D=weights/i3d_torchscript.pt \
     bash scripts/eval/run_generation_eval.sh
 # a second run, paired against the first:
-CKPT=ckpts/dualwm_118k.pt OUT=eval/dualwm_none FEEDBACK=none REF=eval/dualwm DATA=/data/droid \
+CKPT=3view OUT=eval/dualwm_none FEEDBACK=none REF=eval/dualwm DATA=/data/droid \
     I3D=weights/i3d_torchscript.pt bash scripts/eval/run_generation_eval.sh
 ```
 

@@ -75,13 +75,21 @@ DINOv2-B/14 is loaded through `timm` (`vit_base_patch14_dinov2.lvd142m`).
 The weights of DualWM (three views) and DualWM (exterior only) are on the Hugging Face Hub
 ([jaibrdhn/DualWM](https://huggingface.co/jaibrdhn/DualWM)):
 
-```bash
-huggingface-cli download jaibrdhn/DualWM dualwm_3view_118k.safetensors --local-dir checkpoints
-huggingface-cli download jaibrdhn/DualWM dualwm_exterior_118k.safetensors --local-dir checkpoints
+```python
+from dualwm.models.load import build_model
+model = build_model("3view")        # or "exterior"; downloaded on first use, then loaded from the Hugging Face cache
 ```
 
-`build_model("checkpoints/dualwm_3view_118k.safetensors")` loads either one. The exterior-only model takes one exterior
-camera: `DroidWindows(...).window(episode_id, frame, view="ext1")` (or `"ext2"`), and `scripts/generate.py --view ext1`.
+Every script's `--ckpt` / `--ckpt_path` takes these names too (`--ckpt 3view`), or a local file. To download the files
+yourself:
+
+```bash
+huggingface-cli download jaibrdhn/DualWM config.json dualwm_3view_118k.safetensors --local-dir checkpoints
+huggingface-cli download jaibrdhn/DualWM config.json dualwm_exterior_118k.safetensors --local-dir checkpoints
+```
+
+The exterior-only model takes one exterior camera: `DroidWindows(...).window(episode_id, frame, view="ext1")` (or
+`"ext2"`), and `scripts/generate.py --ckpt exterior --view ext1`.
 The checkpoints are fine-tuned from Stable Video Diffusion and are distributed under the Stability AI Community License
 (see the model repository). Powered by Stability AI.
 
@@ -135,7 +143,7 @@ from dualwm.models.load import build_model
 from dualwm.models.sampler import encode_actions, sample_window
 
 cfg = DualWMConfig(packed_root=DATA + "/droid_packed", meta_dir=DATA + "/meta")
-model = build_model("checkpoints/dualwm_3view_118k.safetensors", cfg)   # bf16 on CUDA, eval mode
+model = build_model("3view", cfg)               # bf16 on CUDA, eval mode
 w = DroidWindows(cfg, "val", his_dropout=False).window(episode_id, frame_now)
 lat = w["latent"][None].cuda().bfloat16(); act = w["action"][None].cuda().bfloat16()
 his, cur = lat[:, :6], lat[:, 6]
