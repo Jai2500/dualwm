@@ -4,6 +4,7 @@
 
 Czech Institute of Informatics, Robotics and Cybernetics (CIIRC), Czech Technical University in Prague
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.29191-b31b1b)](https://arxiv.org/abs/2612.29191)
 [![Project page](https://img.shields.io/badge/Project-Page-1f72b8)](https://jaibardhan.com/dualwm/)
 [![Hugging Face model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-ffc107)](https://huggingface.co/jaibrdhn/DualWM)
 
@@ -171,9 +172,13 @@ damped band feedback feeds the head's running estimate for sigma in [1, 20].
 
 ```bibtex
 @misc{bardhan2026dualwm,
-  title  = {{DualWM}: Feature-Space Planning and Video Generation from a Single Diffusion Network},
-  author = {Bardhan, Jai and Isianova, Elizaveta and Sivic, Josef and Petrik, Vladimir},
-  year   = {2026}
+  title         = {{DualWM}: Feature-Space Planning and Video Generation from a Single Diffusion Network},
+  author        = {Bardhan, Jai and Isianova, Elizaveta and Sivic, Josef and Petrik, Vladimir},
+  year          = {2026},
+  eprint        = {2612.29191},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2612.29191}
 }
 ```
 
