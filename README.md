@@ -4,6 +4,9 @@
 
 Czech Institute of Informatics, Robotics and Cybernetics (CIIRC), Czech Technical University in Prague
 
+[![Project page](https://img.shields.io/badge/Project-Page-1f72b8)](https://jaibardhan.com/dualwm/)
+[![Hugging Face model](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-ffc107)](https://huggingface.co/jaibrdhn/DualWM)
+
 DualWM is an action-conditioned video world model for robot manipulation whose diffusion network also predicts the
 DINOv2 features of the future. The same weights are used in two ways:
 
